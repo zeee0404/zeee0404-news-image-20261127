@@ -1,1 +1,1 @@
-{"dependencies":{"@napi-rs/canvas":"^1.2.1"},"description":"Newspaper front page summing up 27 November 2026 world news","license":"MIT","main":"main.ts","name":"zeee0404-news-image-20261127","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
+{"description":"Newspaper front page summing up 27 November 2026 world news","license":"MIT","main":"main.ts","name":"zeee0404-news-image-20261127","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
